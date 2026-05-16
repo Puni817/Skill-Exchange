@@ -1,0 +1,6 @@
+com.skillexchange.test.app-androidTest-0 C:\Users\vasan\.gemini\antigravity\scratch\SkillExchange\app\build\generated\res\resValues\androidTest\debug
+com.skillexchange.test.app-mergeDebugAndroidTestResources-1 C:\Users\vasan\.gemini\antigravity\scratch\SkillExchange\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.skillexchange.test.app-mergeDebugAndroidTestResources-2 C:\Users\vasan\.gemini\antigravity\scratch\SkillExchange\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.skillexchange.test.app-merged_res-3 C:\Users\vasan\.gemini\antigravity\scratch\SkillExchange\app\build\intermediates\merged_res\debugAndroidTest
+com.skillexchange.test.app-core-1.5.0-4 C:\Users\vasan\.gradle\caches\transforms-3\0eb74be259ac62a5ab7a893188cb2484\transformed\core-1.5.0\res
+com.skillexchange.test.app-annotation-experimental-1.3.0-5 C:\Users\vasan\.gradle\caches\transforms-3\ddf7208b77b1cdd75309a4955a70f603\transformed\annotation-experimental-1.3.0\res

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#E67E22</color>
+    <color name="black">#FF000000</color>
+    <color name="bronze">#CD7F32</color>
+    <color name="gold">#FFD700</color>
+    <color name="primary">#2C3E50</color>
+    <color name="primary_dark">#1A252F</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="silver">#C0C0C0</color>
+    <color name="status_accepted">#3498DB</color>
+    <color name="status_cancelled">#7F8C8D</color>
+    <color name="status_completed">#27AE60</color>
+    <color name="status_pending">#95A5A6</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="urgency_flexible">#2ECC71</color>
+    <color name="urgency_this_week">#F39C12</color>
+    <color name="urgency_today">#E74C3C</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">SkillExchange</string>
+    <string name="hint_bio">Tell others about your expertise...</string>
+    <string name="hint_duration">Duration in hours</string>
+    <string name="hint_message">Type a message...</string>
+    <string name="hint_name">Your Name</string>
+    <string name="hint_task_description">What do you need help with?</string>
+    <string name="label_accept">Accept</string>
+    <string name="label_bio">Bio</string>
+    <string name="label_cancel">Cancel</string>
+    <string name="label_chat">Chat</string>
+    <string name="label_experience">Experience (Years)</string>
+    <string name="label_make_offer">Make Offer</string>
+    <string name="label_mark_done">Mark Done</string>
+    <string name="label_post">Post Need</string>
+    <string name="label_save">Save Profile</string>
+    <string name="label_skills">Skills</string>
+    <string name="title_negotiation">Negotiation</string>
+    <string name="title_offers">Offers</string>
+    <string name="title_post_need">Post Need</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_swap_board">Swap Board</string>
+    <style name="Theme.SkillExchange" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+    </style>
+    <style name="Theme.SkillExchange.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

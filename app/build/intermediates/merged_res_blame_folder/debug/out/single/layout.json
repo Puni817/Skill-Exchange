@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.skillexchange.app-mergeDebugResources-3:/layout/item_post.xml",
+        "source": "com.skillexchange.app-main-6:/layout/item_post.xml"
+    },
+    {
+        "merged": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-mergeDebugResources-3:\\layout\\fragment_post_need.xml",
+        "source": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-main-6:\\layout\\fragment_post_need.xml"
+    },
+    {
+        "merged": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-mergeDebugResources-3:\\layout\\item_post.xml",
+        "source": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-main-6:\\layout\\item_post.xml"
+    },
+    {
+        "merged": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-mergeDebugResources-3:\\layout\\fragment_negotiation.xml",
+        "source": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-main-6:\\layout\\fragment_negotiation.xml"
+    },
+    {
+        "merged": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-mergeDebugResources-3:\\layout\\fragment_swap_board.xml",
+        "source": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-main-6:\\layout\\fragment_swap_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-mergeDebugResources-3:\\layout\\fragment_swap_offer.xml",
+        "source": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-main-6:\\layout\\fragment_swap_offer.xml"
+    },
+    {
+        "merged": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-mergeDebugResources-3:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-main-6:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-mergeDebugResources-3:\\layout\\item_message.xml",
+        "source": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-main-6:\\layout\\item_message.xml"
+    },
+    {
+        "merged": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-mergeDebugResources-3:\\layout\\item_ledger.xml",
+        "source": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-main-6:\\layout\\item_ledger.xml"
+    },
+    {
+        "merged": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-mergeDebugResources-3:\\layout\\item_offer.xml",
+        "source": "C:\\Users\\vasan\\.gradle\\daemon\\8.5\\com.skillexchange.app-main-6:\\layout\\item_offer.xml"
+    }
+]

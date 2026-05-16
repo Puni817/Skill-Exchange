@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/swapBoardFragment">
+
+    <fragment
+        android:id="@+id/swapBoardFragment"
+        android:name="com.skillexchange.ui.fragments.SwapBoardFragment"
+        android:label="@string/title_swap_board"
+        tools:layout="@layout/fragment_swap_board">
+        <action
+            android:id="@+id/action_swapBoardFragment_to_postNeedFragment"
+            app:destination="@id/postNeedFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/postNeedFragment"
+        android:name="com.skillexchange.ui.fragments.PostNeedFragment"
+        android:label="@string/title_post_need"
+        tools:layout="@layout/fragment_post_need" />
+
+    <fragment
+        android:id="@+id/swapOfferFragment"
+        android:name="com.skillexchange.ui.fragments.SwapOfferFragment"
+        android:label="@string/title_offers"
+        tools:layout="@layout/fragment_swap_offer">
+        <action
+            android:id="@+id/action_swapOfferFragment_to_negotiationFragment"
+            app:destination="@id/negotiationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/negotiationFragment"
+        android:name="com.skillexchange.ui.fragments.NegotiationFragment"
+        android:label="@string/title_negotiation"
+        tools:layout="@layout/fragment_negotiation">
+        <argument
+            android:name="offerId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.skillexchange.ui.fragments.ProfileFragment"
+        android:label="@string/title_profile"
+        tools:layout="@layout/fragment_profile" />
+</navigation>

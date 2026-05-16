@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">SkillExchange</string>
+    <string name="title_swap_board">Swap Board</string>
+    <string name="title_post_need">Post Need</string>
+    <string name="title_offers">Offers</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_negotiation">Negotiation</string>
+    
+    <string name="label_skills">Skills</string>
+    <string name="label_bio">Bio</string>
+    <string name="label_experience">Experience (Years)</string>
+    <string name="label_save">Save Profile</string>
+    <string name="label_post">Post Need</string>
+    <string name="label_make_offer">Make Offer</string>
+    <string name="label_accept">Accept</string>
+    <string name="label_mark_done">Mark Done</string>
+    <string name="label_cancel">Cancel</string>
+    <string name="label_chat">Chat</string>
+    
+    <string name="hint_name">Your Name</string>
+    <string name="hint_bio">Tell others about your expertise...</string>
+    <string name="hint_task_description">What do you need help with?</string>
+    <string name="hint_duration">Duration in hours</string>
+    <string name="hint_message">Type a message...</string>
+</resources>
